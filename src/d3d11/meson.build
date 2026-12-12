@@ -55,6 +55,7 @@ d3d11_src = [
   'd3d11_texture.cpp',
   'd3d11_util.cpp',
   'd3d11_video.cpp',
+  'd3d11_winrt.cpp',
   'd3d11_view_dsv.cpp',
   'd3d11_view_rtv.cpp',
   'd3d11_view_srv.cpp',
